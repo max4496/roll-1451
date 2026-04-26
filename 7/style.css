@@ -1,0 +1,72 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  background: black;
+  color: white;
+  padding: 10px;
+}
+
+.nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 50px;
+  background: lightblue;
+}
+
+.hero button {
+  padding: 10px;
+  background: blue;
+  color: white;
+  border: none;
+}
+
+/* SERVICES */
+.services {
+  text-align: center;
+  padding: 30px;
+}
+
+.service-box {
+  display: flex;
+  justify-content: center;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+  text-align: center;
+  background: #f4f4f4;
+  padding: 30px;
+}
+
+.test-box {
+  display: flex;
+  justify-content: center;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  background: black;
+  color: white;
+  padding: 10px;
+}

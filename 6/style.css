@@ -1,0 +1,37 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+}
+
+/* PROFILE */
+.profile {
+  text-align: center;
+}
+
+.photo {
+  border-radius: 50%;
+}
+
+/* SECTIONS */
+.section {
+  margin-top: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+  .container {
+    padding: 10px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
